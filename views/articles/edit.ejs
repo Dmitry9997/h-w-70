@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Edit Article</title></head>
+<body>
+  <h1>Edit</h1>
+  <form method="POST" action="/articles/<%= article._id %>?_method=PUT">
+    <input name="title" value="<%= article.title %>" required />
+    <textarea name="content" required><%= article.content %></textarea>
+    <button type="submit">Save</button>
+  </form>
+</body>
+</html>
